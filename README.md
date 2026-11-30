@@ -15,7 +15,7 @@ Or download the APK manually from the [Releases page](https://github.com/DanielS
 Current build:
 
 <!-- current-build:start -->
-**[v0.1.13-nightly.20261125.5258](https://github.com/DanielSintimbrean/t3code-android-nightly/releases/tag/v0.1.13-nightly.20261125.5258)**, built from upstream commit [`bf961f8`](https://github.com/pingdotgg/t3code/commit/bf961f8121c6336915ecf7b3f97ce6e68ab38fd7) on 2026-11-25.
+**[v0.1.14-nightly.20261130.5492](https://github.com/DanielSintimbrean/t3code-android-nightly/releases/tag/v0.1.14-nightly.20261130.5492)**, built from upstream commit [`801da69`](https://github.com/pingdotgg/t3code/commit/801da69aafe4fbd6f99c25451e00376b4782440a) on 2026-11-30.
 <!-- current-build:end -->
 
 What you get:
