@@ -5,8 +5,8 @@
 
 [tools]
 android-sdk = "19.0"
-gh = "2.102.0"
-java = "temurin-17.0.20+101"
+gh = "2.108.0"
+java = "temurin-17.0.21.1+2"
 node = "24.21.0"
 vp = "1.0.0"
 
