@@ -1,5 +1,5 @@
 # Toolchain for building the T3 Code Android Preview APK.
-# Versions follow upstream: node matches `engines` in package.json (^24.13.1),
+# Versions follow upstream: node matches `engines` in package.json (26.15.1),
 # vp matches the `vite-plus` catalog pin, and the Android SDK packages match
 # Expo SDK 58 / React Native 0.88 in apps/mobile.
 
@@ -7,7 +7,7 @@
 android-sdk = "19.0"
 gh = "2.108.0"
 java = "temurin-17.0.21.1+2"
-node = "24.21.0"
+node = "26.15.1"
 vp = "1.0.0"
 
 [tasks.android-sdk]
